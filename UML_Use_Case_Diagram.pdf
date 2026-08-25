@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram name="Use Case Diagram" id="damageReportingUseCase">
+    <mxGraphModel dx="1021" dy="667" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;align=center;spacingTop=8;fillColor=#F5F5F5;strokeColor=#666666;" value="Municipal Infrastructure Damage Reporting App" vertex="1">
+          <mxGeometry height="500" width="800" x="220" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actorCitizen" parent="1" style="shape=umlActor;whiteSpace=wrap;html=1;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Citizen Reporter" vertex="1">
+          <mxGeometry height="70" width="40" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="actorGIS" parent="1" style="shape=umlActor;whiteSpace=wrap;html=1;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;fillColor=#d5e8d4;strokeColor=#82b366;" value="Municipal GIS / Ticketing System" vertex="1">
+          <mxGeometry height="70" width="40" x="40" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="actorEngineer" parent="1" style="shape=umlActor;whiteSpace=wrap;html=1;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Municipal Engineer" vertex="1">
+          <mxGeometry height="70" width="40" x="40" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="UC-01&lt;br&gt;Submit Damage Report" vertex="1">
+          <mxGeometry height="60" width="180" x="280" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="UC-02&lt;br&gt;Upload Damage Photo" vertex="1">
+          <mxGeometry height="60" width="180" x="280" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="UC-06&lt;br&gt;Track Report Status" vertex="1">
+          <mxGeometry height="60" width="180" x="260" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="UC-03&lt;br&gt;Pinpoint Incident Location" vertex="1">
+          <mxGeometry height="60" width="200" x="700" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="UC-04&lt;br&gt;Dispatch Damage Ticket" vertex="1">
+          <mxGeometry height="60" width="200" x="700" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="UC-05&lt;br&gt;Manage Damage Ticket" vertex="1">
+          <mxGeometry height="60" width="180" x="280" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="UC-07&lt;br&gt;Save Report Offline" vertex="1">
+          <mxGeometry height="60" width="200" x="700" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="actorCitizen" style="edgeStyle=none;html=1;endArrow=none;" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="actorCitizen" style="edgeStyle=none;html=1;endArrow=none;" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="actorGIS" style="edgeStyle=none;html=1;endArrow=none;" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="actorGIS" style="edgeStyle=none;html=1;endArrow=none;" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="actorEngineer" style="edgeStyle=none;html=1;endArrow=none;" target="uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="incEdge" edge="1" parent="1" source="uc1" style="dashed=1;html=1;startArrow=none;startFill=0;endArrow=open;endFill=0;fontSize=12;fontStyle=1;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;" target="uc2" value="«include»">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="incEdge2" edge="1" parent="1" source="uc1" style="dashed=1;html=1;startArrow=none;startFill=0;endArrow=open;endFill=0;fontSize=12;fontStyle=1;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;" target="uc4" value="«include»">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="extEdge2" edge="1" parent="1" source="uc7" style="dashed=1;html=1;startArrow=none;startFill=0;endArrow=open;endFill=0;fontSize=12;fontStyle=1;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;" target="uc1" value="«extend»">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
